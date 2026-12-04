@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>WFM Reminder — Water for Myself</title>
+  <title>Drink Water Reminder — Water for Myself</title>
   <style>
     :root {
       --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -950,7 +950,7 @@
         </div>
         <div>
           <div style="display: flex; align-items: center; gap: 8px;">
-            <h1>WFM Reminder</h1>
+            <h1>Drink Water Reminder</h1>
             <span class="brand-badge">v1.5.1</span>
           </div>
           <div style="font-size: 0.76rem; color: var(--text-muted);">Water for Myself</div>
@@ -1229,7 +1229,7 @@
     <!-- Footer -->
     <footer>
       <div>
-        WFM Reminder &bull; Water for Myself &bull; Stored locally in Safari &bull; Works 100% offline
+        Drink Water Reminder &bull; Water for Myself &bull; Stored locally in Safari &bull; Works 100% offline
       </div>
       <div>
         <a href="javascript:void(0)" onclick="openModal('changelogModal')">v1.5.1 Changelog</a> &bull;
@@ -1254,10 +1254,10 @@
           <li><strong>Fresh Countdown:</strong> Automatically starts the countdown timer afresh for the next reminder cycle upon silencing.</li>
         </ul>
 
-        <h4 style="color: var(--accent-primary); margin-bottom: 4px;">Version 1.5.0 (Rebrand: WFM Reminder — Water for Myself)</h4>
+        <h4 style="color: var(--accent-primary); margin-bottom: 4px;">Version 1.5.0 (Rebrand: Drink Water Reminder — Water for Myself)</h4>
         <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 12px;">Released: October 2026</div>
         <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px;">
-          <li><strong>Rebranded Application:</strong> Renamed dashboard to <strong>WFM Reminder</strong>.</li>
+          <li><strong>Rebranded Application:</strong> Renamed dashboard to <strong>Drink Water Reminder</strong>.</li>
           <li><strong>Subtitle Update:</strong> Updated subtitle to <strong>Water for Myself</strong> (WFM).</li>
           <li><strong>Consistent Brand Identity:</strong> Updated browser title bar, header badges, voice announcements, and footer information.</li>
         </ul>
@@ -1412,7 +1412,7 @@
     }
 
     function testDirectVoice() {
-      speakCallout("This is WFM Reminder. Time to drink a fresh glass of water!");
+      speakCallout("This is Drink Water Reminder. Time to drink a fresh glass of water!");
       showToast('🗣 Speaking test voice callout...');
     }
 
@@ -1477,7 +1477,7 @@
       clearInterval(titleBlinkInterval);
       let flag = false;
       titleBlinkInterval = setInterval(() => {
-        document.title = flag ? '🚨 DRINK WATER NOW! 💧' : 'WFM Reminder — Water for Myself';
+        document.title = flag ? '🚨 DRINK WATER NOW! 💧' : 'Drink Water Reminder — Water for Myself';
         flag = !flag;
       }, 700);
 
